@@ -17,7 +17,7 @@ An authenticated chat API on **Render**, backed by **Together AI** chat completi
   <a href="https://docs.together.ai/docs/render-chat-api">
     <img src="https://img.shields.io/badge/Together-Chat%20API-0f6fff" alt="Together AI" />
   </a>
-  <a href="https://discord.gg/gvC7ceS9YS">
+  <a href="https://render.com/discord">
     <img src="https://img.shields.io/badge/Discord-Render%20Developers-5865F2?logo=discord&logoColor=white" alt="Discord" />
   </a>
   <a href="https://discord.gg/9Rk6sSeWEG">
@@ -146,7 +146,7 @@ unset CHAT_API_KEY
 **Render:**
 - [Render Web Services](https://render.com/docs/web-services)
 - [Deploy to Render button](https://render.com/docs/deploy-to-render-button)
-- [Render Developers Discord](https://discord.gg/gvC7ceS9YS)
+- [Render Developers Discord](https://render.com/discord)
 
 **Together AI:**
 - [Build a chat API on Render](https://docs.together.ai/docs/render-chat-api)
